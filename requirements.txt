@@ -1,0 +1,6 @@
+streamlit>=1.68.0
+pandas==3.0.6
+numpy==2.5.5
+scikit-learn==1.9.1
+joblib==1.6.0
+supabase==2.34.1
